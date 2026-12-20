@@ -39,7 +39,7 @@ role:      AI Engineer · Founder, Vision Nexus
 now:       AI Engineer @ Artistic Milliners — Oracle Fusion AI agents
 focus:     [ Agentic AI, LLM Agents, Computer Vision, Deep Learning, ERP Automation ]
 building:  Vision Nexus — AI quality checks for automotive piston rods
-projects:  Piston defect AI · Urdu/Sindhi voice doctor · Bill decoder
+projects:  Piston defect AI · Urdu/Sindhi voice doctor · Bill decoder web app
 teaching:  ML project mentor for school students
 reach me:  linkedin.com/in/aysha-nazir-1bab46265
 ```
@@ -66,7 +66,7 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 |---|---|---|---|
 | [**Piston Defects Identification for Quality Control in Automotive Manufacturing**](https://github.com/AYSHA0021/piston-defects-identification) | Vision Nexus product — offline desktop app: measures piston rod size with OpenCV and finds rust with YOLOv9, from one photo | Size within ±1 px (~±0.05 mm) of a 24.96 mm reference · 🏆 7th / 187 at Indus AI Week 2026 | OpenCV · YOLOv9 · FastAPI · React · Electron |
 | [**Voice Medical Agent**](https://github.com/AYSHA0021/voice-medical-agent) | Voice-first AI doctor: patient speaks symptoms in Urdu, Sindhi or English and hears a doctor-style reply in a native neural voice | 3 languages · 4 STT, 3 LLM, 5 TTS swappable providers · free local mode with Qwen via Ollama | FastAPI · Whisper · GPT-4o / Qwen · Azure Neural TTS |
-| [**Utility Bill Decoder**](https://github.com/AYSHA0021/utility-bill-decoder) | Reads Pakistani electricity bill photos into a strict 18-field JSON schema and answers 12 questions per bill, grounded in the image | K-Electric · LESCO · IESCO · zero dependencies · resumable, schema-checked output · Women Tech Quest 2026 | Python · Gemini Flash-Lite Vision |
+| [**Utility Bill Decoder**](https://github.com/AYSHA0021/utility-bill-decoder) | Web app that reads a photo of a Pakistani electricity bill, checks its math, explains it in English or Urdu and answers questions with Python-computed numbers | 10 test bills · 120 answers · 91% average bill check · 21 tests · Women Tech Quest 2026 | FastAPI · Gemini Vision · Python |
 
 ### 🤖 Enterprise AI agents (Oracle Fusion Agent Studio)
 
