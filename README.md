@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Aysha%20Nazir&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20Computer%20Vision%20%C2%B7%20Founder%2C%20Vision%20Nexus&descSize=16&descAlignY=72" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Aysha&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20Computer%20Vision%20%C2%B7%20Founder%2C%20Vision%20Nexus&descSize=16&descAlignY=72" width="100%"/>
 
 <a href="https://github.com/AYSHA0021">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2DD4BF&center=true&vCenter=true&width=650&lines=Building+AI+agents+for+enterprise+ERP;Computer+vision+for+factory+quality+checks;Hackathon+winner+%F0%9F%8F%86+%C2%B7+ML+mentor" alt="Typing SVG" />
@@ -27,7 +27,7 @@
 I'm an **AI Engineer from Karachi** with 3 years of industry experience. I build **AI agents for enterprise ERP** (Oracle Fusion Agent Studio), **computer vision systems** for factory quality control, and **ML pipelines** in Python. I'm also the founder of **Vision Nexus**, and I mentor students on hands-on machine learning projects.
 
 ```yaml
-name:      Aysha Nazir
+name:      Aysha
 role:      AI Engineer · Founder, Vision Nexus
 now:       AI Engineer @ Artistic Milliners — Oracle Fusion AI agents
 focus:     [ Agentic AI, LLM Agents, Computer Vision, Deep Learning, ERP Automation ]
