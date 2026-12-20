@@ -16,6 +16,7 @@
 <img src="https://img.shields.io/badge/Based%20in-Karachi%2C%20Pakistan-2c5364?style=flat-square"/>
 <img src="https://img.shields.io/badge/Experience-3%20years-2c5364?style=flat-square"/>
 <img src="https://img.shields.io/badge/Hackathons-1st%20place%20winner-f59e0b?style=flat-square"/>
+<img src="https://img.shields.io/badge/Open%20to-Remote%20AI%20roles-2ea44f?style=flat-square"/>
 <img src="https://komarev.com/ghpvc/?username=AYSHA0021&label=Profile%20views&color=2c5364&style=flat-square"/>
 
 </div>
@@ -32,6 +33,7 @@ role:      AI Engineer · Founder, Vision Nexus
 now:       AI Engineer @ Artistic Milliners — Oracle Fusion AI agents
 focus:     [ Agentic AI, LLM Agents, Computer Vision, Deep Learning, ERP Automation ]
 building:  Vision Nexus — AI quality checks for automotive piston rods
+projects:  Piston defect AI · Urdu/Sindhi voice doctor · Bill decoder
 teaching:  ML project mentor for school students
 reach me:  linkedin.com/in/aysha-nazir-1bab46265
 ```
@@ -57,8 +59,8 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 | Project | What it does | Headline result | Stack |
 |---|---|---|---|
 | [**Piston Defects Identification for Quality Control in Automotive Manufacturing**](https://github.com/AYSHA0021/piston-defects-identification) | Vision Nexus product — offline desktop app: measures piston rod size with OpenCV and finds rust with YOLOv9, from one photo | Size within ±1 px (~±0.05 mm) of a 24.96 mm reference · 🏆 7th / 187 at Indus AI Week 2026 | OpenCV · YOLOv9 · FastAPI · React · Electron |
-| **Project 2** | _coming next_ | _–_ | _–_ |
-| **Project 3** | _coming next_ | _–_ | _–_ |
+| [**Voice Medical Agent**](https://github.com/AYSHA0021/voice-medical-agent) | Voice-first AI doctor: patient speaks symptoms in Urdu, Sindhi or English and hears a doctor-style reply in a native neural voice | 3 languages · 4 STT, 3 LLM, 5 TTS swappable providers · free local mode with Qwen via Ollama | FastAPI · Whisper · GPT-4o / Qwen · Azure Neural TTS |
+| [**Utility Bill Decoder**](https://github.com/AYSHA0021/utility-bill-decoder) | Reads Pakistani electricity bill photos into a strict 18-field JSON schema and answers 12 questions per bill, grounded in the image | K-Electric · LESCO · IESCO · zero dependencies · resumable, schema-checked output · Women Tech Quest 2026 | Python · Gemini Flash-Lite Vision |
 
 ### 🤖 Enterprise AI agents (Oracle Fusion Agent Studio)
 
@@ -79,7 +81,7 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 |---|---|---|
 | **UniBot** | AI Agentic Development Competition, Bahria University Karachi | 🥇 1st place |
 | **Vision Nexus** (Piston Defects Identification) | AI Wrapper Competition, Indus AI Week 2026 | 7th of 187 teams |
-| **Bill Decoder** | Women Tech Quest 2026 | Built & presented |
+| [**Utility Bill Decoder**](https://github.com/AYSHA0021/utility-bill-decoder) | Women Tech Quest 2026 — Build Track | Built & presented |
 
 ---
 
@@ -152,7 +154,7 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 
 ## 🤝 Let's connect
 
-Open to **AI Engineer roles**, agentic AI / computer vision projects, and collaboration on Vision Nexus. Feel free to reach out.
+Open to **remote AI Engineer roles** (full-time or contract), agentic AI / computer vision projects, and collaboration on Vision Nexus. Feel free to reach out.
 
 <div align="center">
 <a href="https://www.linkedin.com/in/aysha-nazir-1bab46265/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
