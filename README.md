@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/AYSHA0021">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,30&height=240&section=header&text=Aysha&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Founder%2C%20Vision%20Nexus&descAlignY=58&descSize=18" alt="Aysha" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B2BB3,50:1E6BBA,100:5BB48F&height=240&section=header&text=Aysha&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Founder%2C%20Vision%20Nexus&descAlignY=58&descSize=18" alt="Aysha" />
 </a>
 
 <a href="https://github.com/AYSHA0021">
@@ -173,5 +173,5 @@ Open to **remote AI Engineer roles** (full-time or contract), agentic AI / compu
 <a href="https://www.linkedin.com/in/aysha-nazir-1bab46265/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/AYSHA0021?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_projects-00F7B5?style=for-the-badge&logo=github&logoColor=black" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,30&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BB48F,50:1E6BBA,100:3B2BB3&height=120&section=footer" width="100%"/>
 </div>
