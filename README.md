@@ -1,23 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Aysha&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20Computer%20Vision%20%C2%B7%20Founder%2C%20Vision%20Nexus&descSize=16&descAlignY=72" width="100%"/>
-
 <a href="https://github.com/AYSHA0021">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2DD4BF&center=true&vCenter=true&width=650&lines=Building+AI+agents+for+enterprise+ERP;Computer+vision+for+factory+quality+checks;Hackathon+winner+%F0%9F%8F%86+%C2%B7+ML+mentor" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,30&height=240&section=header&text=Aysha&fontSize=64&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20%E2%80%A2%20Agentic%20AI%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%20Founder%2C%20Vision%20Nexus&descAlignY=58&descSize=18" alt="Aysha" />
 </a>
 
-<br>
+<a href="https://github.com/AYSHA0021">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=600&color=00F7B5&center=true&vCenter=true&multiline=false&width=760&height=50&lines=Building+AI+agents+for+enterprise+ERP;Computer+vision+for+factory+quality+control;Voice+AI+in+Urdu%2C+Sindhi+%26+English;Hackathon+winner+%F0%9F%8F%86+%E2%80%A2+ML+mentor" alt="typing tagline" />
+</a>
 
-<a href="https://www.linkedin.com/in/aysha-nazir-1bab46265/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/AYSHA0021"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<br/>
 
-<br>
+<p>
+  <a href="https://www.linkedin.com/in/aysha-nazir-1bab46265/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/AYSHA0021"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/AYSHA0021?tab=repositories"><img src="https://img.shields.io/badge/-Projects-00F7B5?style=for-the-badge&logo=rocket&logoColor=black" /></a>
+</p>
 
-<img src="https://img.shields.io/badge/Based%20in-Karachi%2C%20Pakistan-2c5364?style=flat-square"/>
-<img src="https://img.shields.io/badge/Experience-3%20years-2c5364?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hackathons-1st%20place%20winner-f59e0b?style=flat-square"/>
-<img src="https://img.shields.io/badge/Open%20to-Remote%20AI%20roles-2ea44f?style=flat-square"/>
-<img src="https://komarev.com/ghpvc/?username=AYSHA0021&label=Profile%20views&color=2c5364&style=flat-square"/>
+<p>
+  <img src="https://img.shields.io/badge/Hackathons-%F0%9F%A5%87_1st_place_winner-F59E0B?style=flat-square" />
+  <img src="https://img.shields.io/badge/Indus_AI_Week_2026-7th_of_187_teams-0A66C2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Experience-3_years-00F7B5?style=flat-square" />
+  <img src="https://img.shields.io/badge/Open_to-Remote_AI_roles-7C3AED?style=flat-square" />
+  <img src="https://img.shields.io/badge/Based_in-Karachi%2C_Pakistan_%F0%9F%87%B5%F0%9F%87%B0-blue?style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=AYSHA0021&style=flat-square&color=00F7B5&label=PROFILE+VIEWS" />
+</p>
 
 </div>
 
@@ -106,6 +112,11 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 <img src="https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logoColor=black"/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/XGBoost-EB5B2D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 </p>
 
 **Data, Cloud & ERP**
@@ -144,10 +155,12 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 ## 📈 GitHub at a glance
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AYSHA0021&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AYSHA0021&layout=compact&theme=tokyonight&hide_border=true"/>
-<br>
-<img src="https://streak-stats.demolab.com?user=AYSHA0021&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=AYSHA0021&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7b5&icon_color=00f7b5&text_color=c9d1d9" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AYSHA0021&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f7b5&text_color=c9d1d9&langs_count=8" />
+<br/>
+<img src="https://streak-stats.demolab.com?user=AYSHA0021&hide_border=true&background=0D1117&ring=00F7B5&fire=F59E0B&currStreakLabel=00F7B5&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" />
+<br/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AYSHA0021&theme=github_dark" width="98%" />
 </div>
 
 ---
@@ -157,7 +170,8 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 Open to **remote AI Engineer roles** (full-time or contract), agentic AI / computer vision projects, and collaboration on Vision Nexus. Feel free to reach out.
 
 <div align="center">
-<a href="https://www.linkedin.com/in/aysha-nazir-1bab46265/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/aysha-nazir-1bab46265/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/AYSHA0021?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_projects-00F7B5?style=for-the-badge&logo=github&logoColor=black" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,30&height=120&section=footer" width="100%"/>
 </div>
