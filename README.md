@@ -70,7 +70,7 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 
 ### 🤖 Enterprise AI agents (Oracle Fusion Agent Studio)
 
-<sub>Design write-ups in <a href="https://github.com/AYSHA0021/oracle-fusion-ai-agents">oracle-fusion-ai-agents</a>. Enterprise work, so the code stays private.</sub>
+<sub>Design write-ups in <a href="https://github.com/AYSHA0021/oracle-fusion-ai-agents">oracle-fusion-ai-agents</a>. Includes cleaned Agent Studio exports: workflows, tools and prompts.</sub>
 
 | Agent | What it does | Highlight |
 |---|---|---|
