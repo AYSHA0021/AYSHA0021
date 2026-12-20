@@ -31,7 +31,7 @@ name:      Aysha
 role:      AI Engineer · Founder, Vision Nexus
 now:       AI Engineer @ Artistic Milliners — Oracle Fusion AI agents
 focus:     [ Agentic AI, LLM Agents, Computer Vision, Deep Learning, ERP Automation ]
-building:  Vision Nexus — AI quality checks for metal rods
+building:  Vision Nexus — AI quality checks for automotive piston rods
 teaching:  ML project mentor for school students
 reach me:  linkedin.com/in/aysha-nazir-1bab46265
 ```
@@ -56,7 +56,7 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 
 | Project | What it does | Headline result | Stack |
 |---|---|---|---|
-| [**Vision Nexus — Metal Rod Inspector**](https://github.com/AYSHA0021/vision-nexus) | Offline desktop app: measures rod size with OpenCV and finds rust with YOLOv9, from one photo | Size within ±1 px (~±0.05 mm) of a 24.96 mm reference · 🏆 7th / 187 at Indus AI Week 2026 | OpenCV · YOLOv9 · FastAPI · React · Electron |
+| [**Piston Defects Identification for Quality Control in Automotive Manufacturing**](https://github.com/AYSHA0021/piston-defects-identification) | Vision Nexus product — offline desktop app: measures piston rod size with OpenCV and finds rust with YOLOv9, from one photo | Size within ±1 px (~±0.05 mm) of a 24.96 mm reference · 🏆 7th / 187 at Indus AI Week 2026 | OpenCV · YOLOv9 · FastAPI · React · Electron |
 | **Project 2** | _coming next_ | _–_ | _–_ |
 | **Project 3** | _coming next_ | _–_ | _–_ |
 
@@ -78,7 +78,7 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 | Project | Event | Result |
 |---|---|---|
 | **UniBot** | AI Agentic Development Competition, Bahria University Karachi | 🥇 1st place |
-| **Vision Nexus** | AI Wrapper Competition, Indus AI Week 2026 | 7th of 187 teams |
+| **Vision Nexus** (Piston Defects Identification) | AI Wrapper Competition, Indus AI Week 2026 | 7th of 187 teams |
 | **Bill Decoder** | Women Tech Quest 2026 | Built & presented |
 
 ---
@@ -120,7 +120,7 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 | When | Role | Highlights |
 |---|---|---|
 | Present<br>Karachi | **AI Engineer** · Artistic Milliners | Built AI agents in Oracle Fusion Agent Studio across Finance, SCM and HR; BI Publisher dashboards and approval notifications; Python ML (XGBoost forecasting) |
-| Present<br>Karachi | **Founder** · Vision Nexus | AI quality inspection for metal rods: OpenCV measurement + YOLOv9 defect detection |
+| Present<br>Karachi | **Founder** · Vision Nexus | AI quality inspection for automotive piston rods: OpenCV measurement + YOLOv9 defect detection |
 | Present | **ML Project Mentor** | Teaching students and guiding hands-on machine learning projects |
 
 ---
