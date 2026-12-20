@@ -70,16 +70,14 @@ reach me:  linkedin.com/in/aysha-nazir-1bab46265
 
 ### 🤖 Enterprise AI agents (Oracle Fusion Agent Studio)
 
-| Agent | What it does |
-|---|---|
-| Supplier Creation Agent | Creates suppliers in Fusion from a chat request |
-| Supplier Management Agent | Updates supplier site, bank and address, with fuzzy name matching |
-| Item Creation & Attribute Split Agents | Create items and split long item descriptions into class attributes |
-| Cash Monitoring Agent | Routes cash questions (AP outflow, AR inflow, bank balance, transfers) |
-| Sales Intelligence Agent | SQL insights plus XGBoost volume forecasting |
-| Payment Approval Agent | Creates payment process requests through standard approval |
+<sub>Design write-ups in <a href="https://github.com/AYSHA0021/oracle-fusion-ai-agents">oracle-fusion-ai-agents</a>. Enterprise work, so the code stays private.</sub>
 
-<sub>Enterprise work — code is private.</sub>
+| Agent | What it does | Highlight |
+|---|---|---|
+| [**Supplier Creation Agent**](https://github.com/AYSHA0021/oracle-fusion-ai-agents/tree/main/agents/supplier-creation-agent) | Supplier form → supplier, banks and sites created → approval → BU and liability setup, fully automatic | ✅ Live in production |
+| [**Sales Analytics Agent**](https://github.com/AYSHA0021/oracle-fusion-ai-agents/tree/main/agents/sales-analytics-agent) | Plain-English sales questions answered with Oracle SQL, XGBoost forecasts (FastAPI) and pandas analysis | Powers a sales dashboard app |
+| [**Cash Monitoring Agent**](https://github.com/AYSHA0021/oracle-fusion-ai-agents/tree/main/agents/cash-monitoring-agent) | One chat for AP outflow, AR inflow, bank balances, transfers and cash forecast | 6 intent branches |
+| Supplier Management · Item Creation · Item Attribute Split · Payment Approval | Supplier updates with fuzzy matching, item creation and attribute splitting, payment process requests through approval | More agents in Agent Studio |
 
 ### 🏆 Hackathon builds
 
